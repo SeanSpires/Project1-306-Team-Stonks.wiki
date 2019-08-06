@@ -17,7 +17,7 @@ public class Task {
 }
 ```
 
-
+```
 Init Tree
 Init empty schedule
 Set root as empty schedule
@@ -29,4 +29,6 @@ Schedule (Schedule S, List<Nodes> Reachable)
             create a new schedule S' from S by putting n in Pi
             Update reachable with nodes reachable from n
             call schedule(schedule S', List<nodes> Reachable)
- 
+        end
+    end
+```
