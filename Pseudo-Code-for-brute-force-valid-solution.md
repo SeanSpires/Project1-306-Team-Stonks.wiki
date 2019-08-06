@@ -6,13 +6,13 @@ public class Schedule{
 
 
 public class Processor {
-    int number;    
+    int processorNumber;    
 }
 
 public class Task {
     int weight;
     Processor processor;
-    List<Node> parentTasks; // List of parent nodes 
+    List<Task> parentTasks; // List of parent nodes 
     HashMap<Task,weight> subTasks; //Task is the child tasks, weight is transition weight
 }
 ```
