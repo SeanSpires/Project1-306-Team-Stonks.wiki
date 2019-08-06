@@ -1,0 +1,1 @@
+All rights reserved &copy;2019. Contributions from [Sean Spires](https://github.com/SeanSpires), [Tyger Kong](https://github.com/WaiHaiDere), [Mario Sinovcic](https://github.com/MarioSinovcic), [Ryan Lim](https://github.com/PabloSushibar), and [Joshua Fu](https://github.com/joshiefu).
