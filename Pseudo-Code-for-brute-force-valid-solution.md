@@ -12,8 +12,8 @@ public class Processor {
 public class Task {
     int weight;
     Processor processor;
-    List<Node> parentTasks;
-    HashMap<Task,int> subTasks;
+    List<Node> parentTasks; // List of parent nodes 
+    HashMap<Task,weight> subTasks; //Task is the child tasks, weight is transition weight
 }
 ```
 
