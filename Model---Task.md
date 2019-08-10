@@ -12,6 +12,7 @@ This is the class for Task objects.
 
 **HashMap**
 1. subTask - Maps a Task and its respective weights together.
+
 | Method | Purpose |
 | ------- | ----------- |
 | LOREM IPSUM |lorem ipsum|
