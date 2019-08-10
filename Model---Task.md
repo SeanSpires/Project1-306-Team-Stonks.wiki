@@ -2,8 +2,6 @@
 
 This is the class for Task objects. 
 
-This class has getters and setters for each private field.
-
 **Fields**
 1. nodeNumber
 2. weight - How long it takes to for the task to complete.
