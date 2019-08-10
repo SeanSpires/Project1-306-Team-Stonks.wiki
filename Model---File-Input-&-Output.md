@@ -1,5 +1,11 @@
 #### FileIO Methods
 
+**Private lists**
+3 lists are instantiated: 
+1. nodeList - List of all nodes (Strings) read from the input file. 
+2. taskList - List of all Tasks that will be instantiated from the read input file. 
+3. transitionList - List of all transitions that is read from the input file. 
+
 | Method | Purpose |
 | ------- | ----------- |
 | void **writeFile(String fileName)** |This method takes in a `String` file name and creates a new output file.<br /> The output file, currently, will consist of the tasks from the input file.|
