@@ -4,5 +4,5 @@
 
 Controller is the liaison between the Model and the View. 
 
-Currently, we do not have a view so Controller is still under development.
+_Currently, we do not have a view so Controller is still under development._
 
