@@ -1,5 +1,3 @@
-# **Work in Progress**
-
 ### View
 
 View is the visualisation of the algorithm. 
