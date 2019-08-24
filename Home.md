@@ -15,3 +15,5 @@
 6. [View](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/View)
 
 7. [View - Components](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/View.-Components)
+
+8. [Controller - MenuController](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Controller-.-MenuController)
