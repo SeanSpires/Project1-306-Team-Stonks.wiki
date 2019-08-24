@@ -2,8 +2,6 @@
 
 This wiki is to document Team Stonks (Team 16)'s implementation of the Branch and Bound algorithm to solve the multi-processing scheduling problem.
 
-The documentation of the code as well as other documents can be accessed using the side bar of this wiki.
-
 ### The Problem
 
 As processor technology have begun to reach physical limitations, more and more computer systems have started to utilise multiple processors (parallelisation) to increase performance.
