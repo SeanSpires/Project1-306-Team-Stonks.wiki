@@ -1,4 +1,4 @@
-#### [Home](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki)
+#### [Home](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Team-Stonks-SE306-Project-1)
 
 <details>
 <summary>Planning</summary>
