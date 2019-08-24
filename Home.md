@@ -2,18 +2,36 @@
 
 ### Links are provide below for the different pages of the wiki.
 
-1. [Pseudo Code for Brute-force Algorithm](https://github.com/SeanSpires/Project1-306/wiki/Pseudo-Code-for-brute-force-valid-solution)
+<details>
+<summary>Project</summary>
 
-2. [Model - File Input & Output](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-File-Input-&-Output)
+</details>
 
-3. [Model - Schedule](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Schedule)
+<details>
 
-4. [Model - Scheduler](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Scheduler)
+<summary>Code</summary>
 
-5. [Model - Task](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Task)
+1. [Model - File Input & Output](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-File-Input-&-Output)
 
-6. [View](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/View)
+2. [Model - Schedule](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Schedule)
 
-7. [View - Components](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/View.-Components)
+3. [Model - Scheduler](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Scheduler)
 
-8. [Controller - MenuController](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Controller-.-MenuController)
+4. [Model - Task](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Task)
+
+5. [View](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/View)
+
+6. [View - Components](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/View.-Components)
+
+7. [Controller - MenuController](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Controller-.-MenuController)
+
+</details>
+
+
+<details>
+
+<summary>Planning</summary>
+
+1. [Meeting Minutes](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Meeting-Minutes)
+
+</details>
