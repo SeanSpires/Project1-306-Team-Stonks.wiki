@@ -1,5 +1,5 @@
 <details>
-<summary> File I/O </summary>
+<summary><strong>File I/O</strong></summary>
 
 Date | Achieved | Driver/Navigator | Problems | Notes
 ------------- | ------------- | ------------- | ------------- | -------------
@@ -13,7 +13,7 @@ Date | Achieved | Driver/Navigator | Problems | Notes
 </details>
 
 <details>
-<summary> Basic Algorithm </summary>
+<summary><strong>Basic Algorithm</strong></summary>
 
 Date | Achieved | Driver/Navigator | Problems | Notes
 ------------- | ------------- | ------------- | ------------- | -------------
@@ -24,7 +24,7 @@ Date | Achieved | Driver/Navigator | Problems | Notes
 </details>
 
 <details>
-<summary> File I/O </summary>
+<summary><strong>Visualisation</strong></summary>
 
 Date | Achieved | Driver/Navigator | Problems | Notes
 ------------- | ------------- | ------------- | ------------- | -------------
