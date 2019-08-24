@@ -36,3 +36,17 @@ Date | Achieved | Driver/Navigator | Problems | Notes
 || Gantt now updates as **Schedule** gets updated | Ryan/Tyger |  | Done as a proof of concept. Need to change where update is called once algorithm implementation is finished|
 
 </details>
+
+<details>
+<summary><strong>Branch-and-Bound</strong></summary>
+
+Date | Achieved | Driver/Navigator | Problems | Notes
+------------- | ------------- | ------------- | ------------- | -------------
+21/08  | Added binary tree implementation <br/> <br/> Set up pseudocode for reading the node file | Mario/Tyger |Need to change binary tree to non-binary| |
+| |Added and attempted implementation for JGraphX library | Tyger/Ryan | Doesn’t zoom or pan <br/><br/>Errors when using `swingNode()`||
+22/08  | Changed from using tree to Gantt chart for visualisation | Ryan/Tyger || Added component files from stack overflow |
+|| Changed FXML to work with Gantt| Mario/Ryan |||
+23/08  | Displays a **Schedule **on Gantt chart<br/><br/>Tool tips added to display task information when hovered | Tyger/Ryan  |||
+|| Gantt now updates as **Schedule** gets updated | Ryan/Tyger |  | Done as a proof of concept. Need to change where update is called once algorithm implementation is finished|
+
+</details>
