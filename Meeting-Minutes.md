@@ -108,5 +108,21 @@
 
 </details>
 
+***
+## **Date: 18th August**
 
+<details>
+
+_Meeting held online_
+
+**Presentation**
+* Slides
+    * Current Progress
+    * Testing
+    * Our Code
+    * Design Patterns used
+    * Challenges
+    * Next steps
+
+</details>
 
