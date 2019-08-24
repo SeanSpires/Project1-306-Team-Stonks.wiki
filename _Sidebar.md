@@ -29,5 +29,6 @@
 <summary>Planning</summary>
 
 * [Meeting Minutes](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Meeting-Minutes)
+* [Pair Programming Logs](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Pair-Programming-Logs)
 
 </details>
