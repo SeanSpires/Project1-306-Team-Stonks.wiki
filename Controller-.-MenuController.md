@@ -1,5 +1,3 @@
-### Menu Controller 
-
 Handles the communication between the GUI and algorithm when visualisation is required
 
 | Method | Purpose |
