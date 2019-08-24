@@ -1,4 +1,4 @@
-#### FileIO Methods
+Provides utility to read the input file into data structures for the algorithm to use as well as writing the algorithm output onto a .dot file 
 
 **Private lists**
 3 lists are instantiated: 
