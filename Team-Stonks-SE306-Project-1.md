@@ -1,5 +1,3 @@
-# Welcome to the SE306 Project One wiki #
-
 This wiki is to document Team Stonks (Team 16)'s implementation of the Branch and Bound algorithm to solve the multi-processing scheduling problem.
 
 ### The Problem
