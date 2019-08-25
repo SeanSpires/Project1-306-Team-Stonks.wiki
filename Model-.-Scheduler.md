@@ -1,6 +1,4 @@
-#### Scheduler Methods
-
-This is the class for Scheduler. It performs the scheduling on schedules by taking in a list of tasks and the current processor it is running on.
+This class creates a schedule given a list of tasks and the current processor it is running on.
 
 | Method | Purpose |
 | ------- | ----------- |
