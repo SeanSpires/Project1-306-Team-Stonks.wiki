@@ -11,5 +11,7 @@ By nature, the Branch-and-Bound algorithm is slower than A* but it guarantees an
 
 
 ### Resources Used
-* [[M M Rahman ] Branch and Bound Algorithm for Multiprocessor Scheduling  ](https://pdfs.semanticscholar.org/1aa2/b187ee99abc19250d5dce73f390a7f65d9fe.pdf?fbclid=IwAR2C-kuNbi2AtXA_lhsHdzhaMtDefDu7T5e0nwH9ojTAS0f2YVTFcrKqp44)
+* [[O. Sinnen ] Reducing the solution space of optimal task scheduling  ](https://researchspace.auckland.ac.nz/handle/2292/30213)
+* [[O. Sinnen ] Schedule length bounds for optimal task scheduling  ](https://scheduling2014.sciencesconf.org/conference/scheduling2014/pages/OliverSinnen.pdf)
+* [[M.M.#  Rahman ] Branch and Bound Algorithm for Multiprocessor Scheduling  ](https://pdfs.semanticscholar.org/1aa2/b187ee99abc19250d5dce73f390a7f65d9fe.pdf?fbclid=IwAR2C-kuNbi2AtXA_lhsHdzhaMtDefDu7T5e0nwH9ojTAS0f2YVTFcrKqp44)
 * [[M.M. Rahman, M.F.I. Chowdhury] Examining Branch and Bound Strategy on Multiprocessor Task Scheduling](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.210.3983&rep=rep1&type=pdf&fbclid=IwAR1VDW3omzAIwA_KqqUOrDA2wKrskk3D4kG-CQy-jk_yPiMVEzzspERZa9s)
