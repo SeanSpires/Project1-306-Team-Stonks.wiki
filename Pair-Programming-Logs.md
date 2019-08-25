@@ -45,7 +45,6 @@ Date | Achieved | Driver/Navigator | Problems | Notes
 21/08  | Added binary tree implementation <br/> <br/> Set up pseudocode for reading the node file | Mario/Tyger |Need to change binary tree to non-binary| |
 | |Added and attempted implementation for JGraphX library | Tyger/Ryan | Doesn’t zoom or pan <br/><br/>Errors when using `swingNode()`||
 22/08  | Changed from using tree to Gantt chart for visualisation | Ryan/Tyger || Added component files from stack overflow |
-| |  | Ryan/Tyger || Added component files from stack overflow |
 || Changed FXML to work with Gantt| Mario/Ryan |||
 23/08  | Displays a **Schedule **on Gantt chart<br/><br/>Tool tips added to display task information when hovered | Tyger/Ryan  |||
 || Fixed the Start Time method to accurately calculate the appropriate start times of specific tasks with considerations of previously scheduled tasks and parental dependencies | Sean/Tyger ||  |
