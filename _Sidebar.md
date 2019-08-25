@@ -17,6 +17,7 @@
 <details>
 <summary>Code</summary>
 
+* [Overview](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Overview)
 * [Model - File Input & Output](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-File-Input-&-Output)
 * [Model - Schedule](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Schedule)
 * [Model - Scheduler](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Scheduler)
