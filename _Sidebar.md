@@ -1,6 +1,19 @@
 #### [Home](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/)
 
 <details>
+<summary>Project</summary>
+
+* [Algorithm](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Algorithm)
+* [Work Breakdown Structure](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Work-Breakdown-Structure)
+* [Project Network](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Project-Network)
+* [Gantt Chart](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Gantt-Chart)
+* [Pair Programming Logs](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Pair-Programming-Logs)
+
+
+
+</details>
+
+<details>
 <summary>Planning</summary>
 
 * [Meeting Minutes](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Meeting-Minutes)
