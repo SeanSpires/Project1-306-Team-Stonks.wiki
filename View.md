@@ -1,4 +1,4 @@
-![](https://i.imgur.com/iOoG90p.png)
+![](https://i.imgur.com/OJQpL9M.jpg)
 
 The View is the visual component of the MVC pattern and displays the visualisation of the algorithm. 
 
