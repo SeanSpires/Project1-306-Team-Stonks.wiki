@@ -48,6 +48,10 @@ Date | Achieved | Driver/Navigator | Problems | Notes
 || Changed FXML to work with Gantt| Mario/Ryan |||
 23/08  | Displays a **Schedule **on Gantt chart<br/><br/>Tool tips added to display task information when hovered | Tyger/Ryan  |||
 || Gantt now updates as **Schedule** gets updated | Ryan/Tyger |  | Done as a proof of concept. Need to change where update is called once algorithm implementation is finished|
+|| Improving algorithm efficiency by eliminating duplicate schedules | Josh/Sean | Java object memory problem | The schedules are not altered appropriately, most likely due to Java is "pass by value". |
+24/08  | Continued with advanced algorithm optimisation. And fixing the Java object passing issue | Sean/Josh  |||
+| | Started the parallelisation of the scheduling algorithm | Sean/Josh  | Algorithm is not scheduling optimally. | The issue may stem from the upper bound calculation method |
+25/08  | Performed some code refactoring and further improvements of the sequential/parallel scheduling algorithm | Sean/Tyger/Ryan  |||
 
 
 </details>
