@@ -1,7 +1,7 @@
 #### [Home](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/)
 
 <details>
-<summary>Project</summary>
+<summary><strong>Project</strong></summary>
 
 * [Algorithm](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Algorithm)
 * [Pair Programming Logs](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Pair-Programming-Logs)
@@ -10,7 +10,7 @@
 </details>
 
 <details>
-<summary>Planning</summary>
+<summary><strong>Planning</strong></summary>
 
 * [Meeting Minutes](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Meeting-Minutes)
 * [Work Breakdown Structure](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Work-Breakdown-Structure)
@@ -23,7 +23,7 @@
 
 
 <details>
-<summary>Code</summary>
+<summary><strong>Code</strong></summary>
 
 * [Overview](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Overview)
 * [Model - File Input & Output](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-File-Input-&-Output)
