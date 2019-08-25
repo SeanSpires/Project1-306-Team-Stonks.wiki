@@ -8,5 +8,5 @@ This class generates a schedule on a different thread given a partial schedule.
 |int **calcMakeSpan(Node node)**| Finds the end time of the schedule |
 |long **calcLowerBound(Node node, int numProc)**| Calculates the end time if the rest of the tasks were to be scheduled directly one after the other. |
 |long **calcUpperBound(Node node, int numProc)**| Calculates a greedy estimate of a completed schedule from the current node |
-|Task **PickGreedyTask(Node node)**| Picks task with smallest weight given all its dependencies are fulfilled |
+|Task **PickGreedyTask(Node node)**| Picks task with smallest weight provided all its dependencies are fulfilled |
 |int **getStartTime(int proc, Task task, Node node)**| Finds start time for a task on a given a process and schedule |
