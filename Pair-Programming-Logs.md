@@ -53,6 +53,7 @@ Date | Achieved | Driver/Navigator | Problems | Notes
 24/08  | Continued with advanced algorithm optimisation. And fixing the Java object passing issue | Sean/Josh  |||
 | | Started the parallelisation of the scheduling algorithm | Sean/Josh  | Algorithm is not scheduling optimally. | The issue may stem from the upper bound calculation method |
 25/08  | Performed some code refactoring and further improvements of the sequential/parallel scheduling algorithm | Sean/Tyger/Ryan  |||
+|| Implemented a test suite to tentatively test the sequential and parallelised algorithm against the provided graphs | Sean/Tyger/Ryan  |||
 
 
 </details>
