@@ -6,10 +6,10 @@ To further our algorithm in terms of speed and validity, then we developed a new
 
 ### Pseduo Code
 
-Use a Priority queue of schedules(partial or complete) ordered by lowest cost
-node = Poll lowest cost item from the queue
-IF a complete schedule, RETURN node
-ELSE
+* Use a Priority queue of schedules(partial or complete) ordered by lowest cost
+* node = Poll lowest cost item from the queue
+* IF a complete schedule, RETURN node
+* ELSE
 * Add item to CLOSED (nodes already seen) list
 * For all unscheduled tasks t
 *     For all processors p
