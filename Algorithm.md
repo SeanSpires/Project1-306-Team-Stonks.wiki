@@ -2,6 +2,7 @@ As decided on in the planning phase, we needed to do research on both the viable
 
 The Branch-and-Bound algorithm which considers all possible solutions to an optimisation problem. This is done in a tree structure, where every node of the tree represents a partial solution to the problem i.e. a partial schedule. A partial solution node is expanded by adding one more stage,thereby creating the children of the node. There is one child for each possible choice. In our case, this means to add the next task to the current route, where every task choice is a different child node. To accelerate the search, we estimate the cost of a node. This is the finishing time of the partial schedule, plus the time taken to complete every unscheduled task. If this is larger than an already known schedule, we can stop to further expand the schedule, i.e. we bound the search. Like this we can exclude entire sub-trees from the search.
 
+### Parallelisation
 The parallelisation of the algorithm is done by splitting the exploration of different schedules into different threads. Each thread will take a partial schedule from a shared priority queue which sorts the schedules starting from lowest end time. If the thread decides that this partial schedule is no longer worth exploring, it will discard it and select another one from the queue.
 
 By nature, the Branch-and-Bound algorithm is slower than A* but it guarantees an optimal scheduling. It is also much easier to parallelise compared to A*.
