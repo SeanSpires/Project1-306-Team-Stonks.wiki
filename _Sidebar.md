@@ -19,9 +19,11 @@
 
 * [Overview](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Overview)
 * [Model - File Input & Output](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-File-Input-&-Output)
-* [Model - Schedule](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Schedule)
 * [Model - Scheduler](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Scheduler)
+* [Model - SchedulerParallel](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-SchedulerParallel)
+* [Model - SchedulerParallelTask](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-SchedulerParallelTask)
 * [Model - Task](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Task)
+* [Model - Node](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Model-.-Node)
 * [View](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/View)
 * [View - Components](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/View.-Components)
 * [Controller - MenuController](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Controller-.-MenuController)
