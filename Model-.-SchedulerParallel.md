@@ -17,4 +17,4 @@
 
 | Method | Purpose |
 | ------- | ----------- |
-|Node **createOptimalSchedule(List<Task> tasks, int numProc, int numCores, MenuController controller)**|**ADD STUFF HERE**|
+| Node **createOptimalSchedule(List<Task> tasks, int numProc, int numCores, MenuController controller)** | **ADD STUFF HERE** |
