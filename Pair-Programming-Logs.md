@@ -42,13 +42,7 @@ Date | Achieved | Driver/Navigator | Problems | Notes
 
 Date | Achieved | Driver/Navigator | Problems | Notes
 ------------- | ------------- | ------------- | ------------- | -------------
-21/08  | Added binary tree implementation <br/> <br/> Set up pseudocode for reading the node file | Mario/Tyger |Need to change binary tree to non-binary| |
-| |Added and attempted implementation for JGraphX library | Tyger/Ryan | Doesn’t zoom or pan <br/><br/>Errors when using `swingNode()`||
-22/08  | Changed from using tree to Gantt chart for visualisation | Ryan/Tyger || Added component files from stack overflow |
-|| Changed FXML to work with Gantt| Mario/Ryan |||
-23/08  | Displays a **Schedule ** on Gantt chart<br/><br/>Tool tips added to display task information when hovered | Tyger/Ryan  |||
-|| Fixed the Start Time method to accurately calculate the appropriate start times of specific tasks with considerations of previously scheduled tasks and parental dependencies | Sean/Tyger ||  |
-|| Gantt now updates as **Schedule** gets updated | Ryan/Tyger |  | Done as a proof of concept. Need to change where update is called once algorithm implementation is finished|
+|23/08| Fixed the Start Time method to accurately calculate the appropriate start times of specific tasks with considerations of previously scheduled tasks and parental dependencies | Sean/Tyger ||  |
 || Improving algorithm efficiency by eliminating duplicate schedules | Josh/Sean | Java object memory problem | The schedules are not altered appropriately, most likely due to Java is "pass by value". |
 24/08  | Continued with advanced algorithm optimisation. And fixing the Java object passing issue | Sean/Josh  |||
 | | Started the parallelisation of the scheduling algorithm | Sean/Josh  | Algorithm is not scheduling optimally. | The issue may stem from the upper bound calculation method |
