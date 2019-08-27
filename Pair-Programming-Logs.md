@@ -49,5 +49,14 @@ Date | Achieved | Driver/Navigator | Problems | Notes
 25/08  | Performed some code refactoring and further improvements of the sequential/parallel scheduling algorithm | Sean/Tyger/Ryan  |||
 || Implemented a test suite to tentatively test the sequential and parallelised algorithm against the provided graphs | Ryan/Josh |||
 
+</details>
+
+<details>
+<summary><strong>Branch-and-Bound A*</strong></summary>
+
+Date | Achieved | Driver/Navigator | Problems | Notes
+------------- | ------------- | ------------- | ------------- | -------------
+|23/08| Implemented A* like heuristics to aid in the traversal of the search space. This included changing conditions on which nodes to explore, functions to compute heuristics and storing these in objects. Also made a slight change to paralleised algorithm to speed it up, this was mainly based on how the thread end condition.    | Sean/Mario|| Much faster than branch and bound as described by MM Raham, bottom level computation algo taken from Oliver's paper |
+
 
 </details>
