@@ -6,23 +6,26 @@ To further our algorithm in terms of speed and validity, then we developed a new
 
 ### Pseduo Code
 
-* Use a Priority queue of schedules(partial or complete) ordered by lowest cost
-* node = Poll lowest cost item from the queue
-* IF a complete schedule, RETURN node
-* ELSE
-* Add item to CLOSED (nodes already seen) list
-* For all unscheduled tasks t
-*     For all processors p
-*       Schedule task t on processor p
-*       Calculate cost of new partial schedule using COMPUTATIONAL BOTTOM LEVEL
-*       If partial schedule is contained in CLOSED list
-*           DELETE new partial schedule
-*       If cost > best cost 
-*           DELETE new partial schedule
-*       If cost < best FINISHED SCHEDULE COST && schedule is finished
-*            Best cost = cost
-* Add new partial schedule to the priority queue(unless deleted)
-* REPEAT
+```
+ Use a Priority queue of schedules(partial or complete) ordered by lowest cost
+ node = Poll lowest cost item from the queue
+ IF a complete schedule, RETURN node
+ ELSE
+     Add item to CLOSED (nodes already seen) list
+     For all unscheduled tasks t
+         For all processors p
+             Schedule task t on processor p
+             Calculate cost of new partial schedule using COMPUTATIONAL BOTTOM LEVEL
+             If partial schedule is contained in CLOSED list
+                 DELETE new partial schedule
+             If cost > best cost 
+                 DELETE new partial schedule
+             If cost < best FINISHED SCHEDULE COST && schedule is finished
+                 Best cost = cost
+     Add new partial schedule to the priority queue(unless deleted)
+ REPEAT
+
+```
 
 ### Parallelisation
 The parallelisation of the algorithm is done by splitting the exploration of different paths into different threads. Each thread will take a partial schedule from a shared priority queue which sorts the schedules starting from the lowest end time. If the thread decides that this partial schedule is no longer worth exploring, it will discard it and select another one from the queue. With this move, we have more threads exploring the large search space in order to find the optimal solution quicker. 
