@@ -1,6 +1,6 @@
 #### [Home](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/)
 
-<details>
+<details open>
 <summary><strong>Project</strong></summary>
 
 * [Algorithm](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Algorithm)
@@ -9,7 +9,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Planning</strong></summary>
 
 * [Meeting Minutes](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Meeting-Minutes)
@@ -22,7 +22,7 @@
 </details>
 
 
-<details>
+<details open>
 <summary><strong>Code</strong></summary>
 
 * [Overview](https://github.com/SeanSpires/Project1-306-Team-Stonks/wiki/Overview)
